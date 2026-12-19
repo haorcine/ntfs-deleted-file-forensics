@@ -1,0 +1,5 @@
+Probe file: E:\ERASER-PROBE\probe.txt
+Original SHA256: 7924E740F75345776D787687FD387FC4725A95A86362603E81FBBA17F9E290DD
+After Eraser: False
+Target type: File
+Erasure method: Pseudorandom Data (1 pass)

@@ -1,0 +1,9 @@
+Experiment: K02-R1-A
+Original file: DEL-020.txt
+Original path: E:\K02-R1-A\data\del\DEL-020.txt
+Original size: 1322 bytes
+Recovered file: K02-R59IIID-recovered.txt
+Recovered size: 1322 bytes
+Ground Truth SHA-256: D668AA73D7B556A73A71C4A0C33D51BD8767286A0560BBFDAF81270DC73A28A5
+Recovered SHA-256: D668AA73D7B556A73A71C4A0C33D51BD8767286A0560BBFDAF81270DC73A28A5
+Verification: MATCH

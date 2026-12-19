@@ -1,0 +1,7 @@
+Original file: DEL-016.txt
+Original path: E:\K02-R1-A\data\del\DEL-016.txt
+Original size: 1322 bytes
+Recovered size: 1322 bytes
+Original SHA256: 55B96C479D42C1642177449E8ECF9A9F5AF6CDC2EB4567EAA68FD2654FA67084
+Recovered SHA256: 55b96c479d42c1642177449e8ecf9a9f5af6cdc2eb4567eaa68fd2654fa67084
+Hash comparison: MATCH

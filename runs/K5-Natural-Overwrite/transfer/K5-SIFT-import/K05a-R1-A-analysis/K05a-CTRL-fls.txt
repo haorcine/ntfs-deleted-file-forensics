@@ -1,0 +1,10 @@
+r/r 55-128-3:	K05a-R1-A/data/ctrl/CTRL-001.txt
+r/r 56-128-3:	K05a-R1-A/data/ctrl/CTRL-002.txt
+r/r 57-128-3:	K05a-R1-A/data/ctrl/CTRL-003.txt
+r/r 58-128-3:	K05a-R1-A/data/ctrl/CTRL-004.txt
+r/r 68-128-3:	K05a-R1-A/data/ctrl/CTRL-005.txt
+r/r 69-128-3:	K05a-R1-A/data/ctrl/CTRL-006.txt
+r/r 70-128-3:	K05a-R1-A/data/ctrl/CTRL-007.txt
+r/r 71-128-3:	K05a-R1-A/data/ctrl/CTRL-008.txt
+r/r 72-128-3:	K05a-R1-A/data/ctrl/CTRL-009.txt
+r/r 73-128-3:	K05a-R1-A/data/ctrl/CTRL-010.txt

@@ -1,0 +1,29 @@
+
+# Virtual machine disk images
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.raw
+*.dd
+*.E01
+
+# Large forensic disk images and recovered data
+disk-images/
+forensic-images/
+recovered-files/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log~
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
