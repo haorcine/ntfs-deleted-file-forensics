@@ -1,0 +1,199 @@
+441-Version: 2.0 Length: 152
+442-Reference Number: 47-1
+443-Parent Reference Number: 36-1
+444-Update Sequence Number: 4288
+445-Time: 2026-12-16 12:05:03.402373100 (UTC)
+446:Reason: FILE_DELETE CLOSE 
+447-Source Info: 
+448-Security Id: 0
+449-Attributes: HIDDEN SYSTEM ARCHIVE 
+450-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.1
+451-
+452-Version: 2.0 Length: 152
+453-Reference Number: 48-1
+454-Parent Reference Number: 36-1
+455-Update Sequence Number: 4440
+456-Time: 2026-12-16 12:05:03.407500500 (UTC)
+457:Reason: FILE_DELETE CLOSE 
+458-Source Info: 
+459-Security Id: 0
+460-Attributes: HIDDEN SYSTEM ARCHIVE 
+461-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.1
+462-
+463-Version: 2.0 Length: 152
+464-Reference Number: 49-1
+465-Parent Reference Number: 36-1
+466-Update Sequence Number: 4592
+467-Time: 2026-12-16 12:05:03.410061600 (UTC)
+468:Reason: FILE_DELETE CLOSE 
+469-Source Info: 
+470-Security Id: 0
+471-Attributes: HIDDEN SYSTEM ARCHIVE 
+472-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.2
+473-
+474-Version: 2.0 Length: 152
+475-Reference Number: 50-1
+476-Parent Reference Number: 36-1
+477-Update Sequence Number: 4744
+478-Time: 2026-12-16 12:05:03.410061600 (UTC)
+479:Reason: FILE_DELETE CLOSE 
+480-Source Info: 
+481-Security Id: 0
+482-Attributes: HIDDEN SYSTEM ARCHIVE 
+483-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.2
+484-
+485-Version: 2.0 Length: 152
+486-Reference Number: 51-1
+487-Parent Reference Number: 36-1
+488-Update Sequence Number: 4896
+489-Time: 2026-12-16 12:05:03.412157900 (UTC)
+490:Reason: FILE_DELETE CLOSE 
+491-Source Info: 
+492-Security Id: 0
+493-Attributes: HIDDEN SYSTEM ARCHIVE 
+494-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.3
+495-
+496-Version: 2.0 Length: 152
+497-Reference Number: 52-1
+498-Parent Reference Number: 36-1
+499-Update Sequence Number: 5048
+500-Time: 2026-12-16 12:05:03.457392000 (UTC)
+501:Reason: FILE_DELETE CLOSE 
+502-Source Info: 
+503-Security Id: 0
+504-Attributes: HIDDEN SYSTEM ARCHIVE 
+505-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.3
+506-
+507-Version: 2.0 Length: 152
+508-Reference Number: 53-1
+509-Parent Reference Number: 36-1
+510-Update Sequence Number: 5200
+511-Time: 2026-12-16 12:05:03.457392000 (UTC)
+512:Reason: FILE_DELETE CLOSE 
+513-Source Info: 
+514-Security Id: 0
+515-Attributes: HIDDEN SYSTEM ARCHIVE 
+516-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.4
+517-
+518-Version: 2.0 Length: 152
+519-Reference Number: 54-1
+520-Parent Reference Number: 36-1
+521-Update Sequence Number: 5352
+522-Time: 2026-12-16 12:05:03.459839100 (UTC)
+523:Reason: FILE_DELETE CLOSE 
+524-Source Info: 
+525-Security Id: 0
+526-Attributes: HIDDEN SYSTEM ARCHIVE 
+527-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.4
+528-
+529-Version: 2.0 Length: 152
+530-Reference Number: 55-1
+531-Parent Reference Number: 36-1
+532-Update Sequence Number: 5504
+533-Time: 2026-12-16 12:05:03.463995000 (UTC)
+534:Reason: FILE_DELETE CLOSE 
+535-Source Info: 
+536-Security Id: 0
+537-Attributes: HIDDEN SYSTEM ARCHIVE 
+538-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.5
+539-
+540-Version: 2.0 Length: 152
+541-Reference Number: 56-1
+542-Parent Reference Number: 36-1
+543-Update Sequence Number: 5656
+544-Time: 2026-12-16 12:05:03.463995000 (UTC)
+545:Reason: FILE_DELETE CLOSE 
+546-Source Info: 
+547-Security Id: 0
+548-Attributes: HIDDEN SYSTEM ARCHIVE 
+549-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.5
+550-
+551-Version: 2.0 Length: 152
+552-Reference Number: 57-1
+553-Parent Reference Number: 36-1
+554-Update Sequence Number: 5808
+555-Time: 2026-12-16 12:05:03.468455900 (UTC)
+556:Reason: FILE_DELETE CLOSE 
+557-Source Info: 
+558-Security Id: 0
+559-Attributes: HIDDEN SYSTEM ARCHIVE 
+560-Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.6
+561-
+562-Version: 2.0 Length: 152
+563-Reference Number: 58-1
+564-Parent Reference Number: 36-1
+565-Update Sequence Number: 5960
+566-Time: 2026-12-16 12:05:03.470567900 (UTC)
+567:Reason: FILE_DELETE CLOSE 
+568-Source Info: 
+569-Security Id: 0
+570-Attributes: HIDDEN SYSTEM ARCHIVE 
+571-Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.6
+572-
+573-Version: 2.0 Length: 152
+574-Reference Number: 45-1
+575-Parent Reference Number: 36-1
+576-Update Sequence Number: 6112
+577-Time: 2026-12-16 12:05:03.473393100 (UTC)
+578:Reason: FILE_DELETE CLOSE 
+579-Source Info: 
+580-Security Id: 0
+581-Attributes: HIDDEN SYSTEM ARCHIVE 
+582-Name: FVE2.{93de4bce-e958-48b6-9fac-602d0294e5ef}.1
+583-
+584-Version: 2.0 Length: 152
+585-Reference Number: 46-1
+586-Parent Reference Number: 36-1
+587-Update Sequence Number: 6264
+588-Time: 2026-12-16 12:05:03.473393100 (UTC)
+589:Reason: FILE_DELETE CLOSE 
+590-Source Info: 
+591-Security Id: 0
+592-Attributes: HIDDEN SYSTEM ARCHIVE 
+593-Name: FVE2.{93de4bce-e958-48b6-9fac-602d0294e5ef}.2
+594-
+--
+1046-Version: 2.0 Length: 96
+1047-Reference Number: 48-2
+1048-Parent Reference Number: 46-2
+1049-Update Sequence Number: 10512
+1050-Time: 2026-12-18 12:47:14.673046200 (UTC)
+1051:Reason: FILE_DELETE CLOSE 
+1052-Source Info: 
+1053-Security Id: 0
+1054-Attributes: ARCHIVE 
+1055-Name: pilot-eraser.txt
+1056-
+1057-Version: 2.0 Length: 72
+1058-Reference Number: 46-2
+1059-Parent Reference Number: 45-2
+1060-Update Sequence Number: 10608
+1061-Time: 2026-12-18 12:47:14.675964800 (UTC)
+1062:Reason: FILE_DELETE CLOSE 
+1063-Source Info: 
+1064-Security Id: 0
+1065-Attributes: DIRECTORY 
+1066-Name: ERASER
+1067-
+1068-Version: 2.0 Length: 72
+1069-Reference Number: 47-2
+1070-Parent Reference Number: 45-2
+1071-Update Sequence Number: 10680
+1072-Time: 2026-12-18 12:47:14.675964800 (UTC)
+1073:Reason: FILE_DELETE CLOSE 
+1074-Source Info: 
+1075-Security Id: 0
+1076-Attributes: DIRECTORY 
+1077-Name: NORMAL
+1078-
+1079-Version: 2.0 Length: 72
+1080-Reference Number: 45-2
+1081-Parent Reference Number: 5-5
+1082-Update Sequence Number: 10752
+1083-Time: 2026-12-18 12:47:14.675964800 (UTC)
+1084:Reason: FILE_DELETE CLOSE 
+1085-Source Info: 
+1086-Security Id: 0
+1087-Attributes: DIRECTORY 
+1088-Name: PILOT
+1089-

@@ -1,0 +1,29 @@
+﻿
+
+OperationalStatus     : OK
+HealthStatus          : Healthy
+DriveType             : Fixed
+FileSystemType        : NTFS
+DedupMode             : NotAvailable
+ReFSDedupMode         : NotAvailable
+ObjectId              : {1}\\DESKTOP-DA8N5QO\root/Microsoft/Windows/Storage/Providers_v2\WSP_Volume.ObjectId="{b88200c7-f1f0
+                        -11f1-81ff-806e6f6e6963}:VO:\\?\Volume{a5cd9c12-edab-4538-a9b7-d53ab8feab28}\"
+PassThroughClass      : 
+PassThroughIds        : 
+PassThroughNamespace  : 
+PassThroughServer     : 
+UniqueId              : \\?\Volume{a5cd9c12-edab-4538-a9b7-d53ab8feab28}\
+AllocationUnitSize    : 4096
+DriveLetter           : E
+FileSystem            : NTFS
+FileSystemLabel       : EXPERIMENT
+Path                  : \\?\Volume{a5cd9c12-edab-4538-a9b7-d53ab8feab28}\
+Size                  : 2128605184
+SizeRemaining         : 2007658496
+PSComputerName        : 
+CimClass              : ROOT/Microsoft/Windows/Storage:MSFT_Volume
+CimInstanceProperties : {ObjectId, PassThroughClass, PassThroughIds, PassThroughNamespace...}
+CimSystemProperties   : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+

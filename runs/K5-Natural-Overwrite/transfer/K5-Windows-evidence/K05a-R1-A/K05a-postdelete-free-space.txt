@@ -1,0 +1,10 @@
+﻿
+
+DriveLetter   : E
+FileSystem    : NTFS
+Size          : 2128605184
+SizeRemaining : 2007658496
+HealthStatus  : Healthy
+
+
+

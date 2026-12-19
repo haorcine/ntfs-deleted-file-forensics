@@ -1,0 +1,32 @@
+MFT Entry Header Values:
+Entry: 59        Sequence: 2
+$LogFile Sequence Number: 8440862
+Allocated File
+Links: 1
+
+$STANDARD_INFORMATION Attribute Values:
+Flags: Hidden, System, Sparse
+Owner ID: 0
+Security ID: 257  (S-1-5-18)
+Created:	2026-12-15 14:14:28.031412900 (UTC)
+File Modified:	2026-12-15 14:14:28.031412900 (UTC)
+MFT Modified:	2026-12-15 14:14:28.031412900 (UTC)
+Accessed:	2026-12-15 14:14:28.031412900 (UTC)
+
+$FILE_NAME Attribute Values:
+Flags: Hidden, System
+Name: $UsnJrnl
+Parent MFT Entry: 11 	Sequence: 11
+Allocated Size: 0   	Actual Size: 0
+Created:	2026-12-15 14:14:28.031412900 (UTC)
+File Modified:	2026-12-15 14:14:28.031412900 (UTC)
+MFT Modified:	2026-12-15 14:14:28.031412900 (UTC)
+Accessed:	2026-12-15 14:14:28.031412900 (UTC)
+
+Attributes: 
+Type: $STANDARD_INFORMATION (16-0)   Name: N/A   Resident   size: 72
+Type: $FILE_NAME (48-1)   Name: N/A   Resident   size: 82
+Type: $DATA (128-3)   Name: $J   Non-Resident, Sparse   size: 25744  init_size: 25744
+2168 2169 2170 2171 2172 2173 2174 0 
+0 0 0 0 0 0 0 0 
+Type: $DATA (128-8)   Name: $Max   Resident   size: 32

@@ -1,0 +1,33 @@
+MFT Entry Header Values:
+Entry: 69        Sequence: 1
+$LogFile Sequence Number: 8439693
+Allocated Directory
+Links: 1
+
+$STANDARD_INFORMATION Attribute Values:
+Flags: 
+Owner ID: 0
+Security ID: 272  (S-1-5-32-544)
+Last User Journal Update Sequence Number: 15616
+Created:	2026-12-18 12:52:43.564594300 (UTC)
+File Modified:	2026-12-18 12:52:43.564594300 (UTC)
+MFT Modified:	2026-12-18 12:52:43.564594300 (UTC)
+Accessed:	2026-12-18 13:05:59.093527800 (UTC)
+
+$FILE_NAME Attribute Values:
+Flags: Directory
+Name: del
+Parent MFT Entry: 45 	Sequence: 3
+Allocated Size: 0   	Actual Size: 0
+Created:	2026-12-18 12:52:43.564594300 (UTC)
+File Modified:	2026-12-18 12:52:43.564594300 (UTC)
+MFT Modified:	2026-12-18 12:52:43.564594300 (UTC)
+Accessed:	2026-12-18 12:52:43.564594300 (UTC)
+
+Attributes: 
+Type: $STANDARD_INFORMATION (16-0)   Name: N/A   Resident   size: 72
+Type: $FILE_NAME (48-2)   Name: N/A   Resident   size: 72
+Type: $INDEX_ROOT (144-5)   Name: $I30   Resident   size: 56
+Type: $INDEX_ALLOCATION (160-3)   Name: $I30   Non-Resident   size: 4096  init_size: 4096
+2144 
+Type: $BITMAP (176-4)   Name: $I30   Resident   size: 8

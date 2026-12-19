@@ -1,0 +1,566 @@
+﻿USN Journal ID    : 0x01dd8c9e9862c511
+First USN         : 0
+Next USN          : 33472
+Start USN         : 29904
+Min major version : Supported=2, requested=2
+Max major version : Supported=4, requested=4
+
+Usn               : 29904
+File name         : $R3CNQB5.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000045
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 29992
+File name         : $I3CNQB5.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000063
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30080
+File name         : $R59IIID.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000053
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30168
+File name         : $I59IIID.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000071
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30256
+File name         : $R8OJNRB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000002000000000038
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30344
+File name         : $I8OJNRB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000005f
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30432
+File name         : $R9JO671.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000002000000000037
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30520
+File name         : $I9JO671.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000005e
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30608
+File name         : $RA0SRFL.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004c
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30696
+File name         : $IA0SRFL.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006a
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30784
+File name         : $RBNHQPP.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004a
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30872
+File name         : $IBNHQPP.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000068
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 30960
+File name         : $RG6P94O.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000047
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31048
+File name         : $IG6P94O.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000065
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31136
+File name         : $RGBD9FB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000052
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31224
+File name         : $IGBD9FB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000070
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31312
+File name         : $RH3KIAR.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000200000000003a
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31400
+File name         : $IH3KIAR.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000061
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31488
+File name         : $RIISO8Y.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000051
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31576
+File name         : $IIISO8Y.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006f
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31664
+File name         : $RKEN3R8.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004e
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31752
+File name         : $IKEN3R8.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006c
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31840
+File name         : $RLP59R4.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004b
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 31928
+File name         : $ILP59R4.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000069
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32016
+File name         : $RN1U7HD.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000002000000000039
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32104
+File name         : $IN1U7HD.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000060
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32192
+File name         : $RO9P9P2.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000049
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32280
+File name         : $IO9P9P2.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000067
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32368
+File name         : $RP4EKSY.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004d
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32456
+File name         : $IP4EKSY.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006b
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32544
+File name         : $RQD0YKE.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000004f
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32632
+File name         : $IQD0YKE.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006d
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32768
+File name         : $RVC6QXI.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000044
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32856
+File name         : $IVC6QXI.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000062
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 32944
+File name         : $RW0IASB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000048
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 33032
+File name         : $IW0IASB.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000066
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 33120
+File name         : $RY239OT.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000046
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 33208
+File name         : $IY239OT.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000064
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 33296
+File name         : $RZT7C91.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 00000000000000000001000000000050
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104
+
+Usn               : 33384
+File name         : $IZT7C91.txt
+File name length  : 24
+Reason            : 0x80000200: File delete | Close
+Time stamp        : 12/17/2026 20:44:17
+File attributes   : 0x00000020: Archive
+File ID           : 0000000000000000000100000000006e
+Parent file ID    : 00000000000000000001000000000041
+Source info       : 0x00000000: *NONE*
+Security ID       : 0
+Major version     : 3
+Minor version     : 0
+Record length     : 104

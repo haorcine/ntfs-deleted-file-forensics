@@ -1,0 +1,7 @@
+Original file: DEL-015.txt
+Original path: E:\K02-R1-A\data\del\DEL-015.txt
+Original size: 1322 bytes
+Recovered size: 1322 bytes
+Original SHA256: 0CB2B1DFB0C7011EB913D5B9037BD4D374D49028E3787789E1094810E2446053
+Recovered SHA256: 0cb2b1dfb0c7011eb913d5b9037bd4d374d49028e3787789e1094810e2446053
+Hash comparison: MATCH

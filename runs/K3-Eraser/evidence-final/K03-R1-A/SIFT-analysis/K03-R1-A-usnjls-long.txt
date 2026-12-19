@@ -1,0 +1,2937 @@
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 0
+Time: 2026-12-15 15:02:53.555183200 (UTC)
+Reason: DATA_OVERWRITE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 88
+Time: 2026-12-15 15:02:53.555183200 (UTC)
+Reason: DATA_OVERWRITE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 176
+Time: 2026-12-16 11:56:29.228265000 (UTC)
+Reason: DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 328
+Time: 2026-12-16 11:56:29.230273600 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 120
+Reference Number: 60-1
+Parent Reference Number: 36-1
+Update Sequence Number: 480
+Time: 2026-12-16 11:56:38.130379000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ClientRecoveryPasswordRotation
+
+Version: 2.0 Length: 120
+Reference Number: 60-1
+Parent Reference Number: 36-1
+Update Sequence Number: 600
+Time: 2026-12-16 11:56:38.130379000 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ClientRecoveryPasswordRotation
+
+Version: 2.0 Length: 120
+Reference Number: 60-1
+Parent Reference Number: 36-1
+Update Sequence Number: 720
+Time: 2026-12-16 11:56:38.132603400 (UTC)
+Reason: SECURITY_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ClientRecoveryPasswordRotation
+
+Version: 2.0 Length: 120
+Reference Number: 60-1
+Parent Reference Number: 36-1
+Update Sequence Number: 840
+Time: 2026-12-16 11:56:38.132603400 (UTC)
+Reason: SECURITY_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ClientRecoveryPasswordRotation
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 960
+Time: 2026-12-16 11:56:38.139089400 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1072
+Time: 2026-12-16 11:56:38.139089400 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 112
+Reference Number: 62-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1184
+Time: 2026-12-16 11:56:38.148398800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: FveDecryptedVolumeFolder
+
+Version: 2.0 Length: 112
+Reference Number: 62-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1296
+Time: 2026-12-16 11:56:38.148398800 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: FveDecryptedVolumeFolder
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1408
+Time: 2026-12-16 11:56:38.151389600 (UTC)
+Reason: SECURITY_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1520
+Time: 2026-12-16 11:56:38.152145900 (UTC)
+Reason: SECURITY_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 96
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1632
+Time: 2026-12-16 12:00:25.620545200 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log.tmp
+
+Version: 2.0 Length: 96
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1728
+Time: 2026-12-16 12:00:25.620545200 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log.tmp
+
+Version: 2.0 Length: 96
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1824
+Time: 2026-12-16 12:00:25.649643500 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log.tmp
+
+Version: 2.0 Length: 96
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 1920
+Time: 2026-12-16 12:00:25.655179400 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log.tmp
+
+Version: 2.0 Length: 96
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 2016
+Time: 2026-12-16 12:00:25.655179400 (UTC)
+Reason: RENAME_OLD_NAME 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log.tmp
+
+Version: 2.0 Length: 88
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 2112
+Time: 2026-12-16 12:00:25.655179400 (UTC)
+Reason: RENAME_NEW_NAME 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log
+
+Version: 2.0 Length: 88
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 2200
+Time: 2026-12-16 12:00:25.655179400 (UTC)
+Reason: RENAME_NEW_NAME CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log
+
+Version: 2.0 Length: 88
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 2288
+Time: 2026-12-16 12:00:25.806728100 (UTC)
+Reason: DATA_OVERWRITE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log
+
+Version: 2.0 Length: 88
+Reference Number: 64-1
+Parent Reference Number: 5-5
+Update Sequence Number: 2376
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: $RECYCLE.BIN
+
+Version: 2.0 Length: 88
+Reference Number: 64-1
+Parent Reference Number: 5-5
+Update Sequence Number: 2464
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: $RECYCLE.BIN
+
+Version: 2.0 Length: 88
+Reference Number: 64-1
+Parent Reference Number: 5-5
+Update Sequence Number: 2552
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: $RECYCLE.BIN
+
+Version: 2.0 Length: 88
+Reference Number: 64-1
+Parent Reference Number: 5-5
+Update Sequence Number: 2640
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: $RECYCLE.BIN
+
+Version: 2.0 Length: 152
+Reference Number: 65-1
+Parent Reference Number: 64-1
+Update Sequence Number: 2728
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: S-1-5-21-3903762721-103880544-465573593-1001
+
+Version: 2.0 Length: 152
+Reference Number: 65-1
+Parent Reference Number: 64-1
+Update Sequence Number: 2880
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: S-1-5-21-3903762721-103880544-465573593-1001
+
+Version: 2.0 Length: 152
+Reference Number: 65-1
+Parent Reference Number: 64-1
+Update Sequence Number: 3032
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: S-1-5-21-3903762721-103880544-465573593-1001
+
+Version: 2.0 Length: 152
+Reference Number: 65-1
+Parent Reference Number: 64-1
+Update Sequence Number: 3184
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: S-1-5-21-3903762721-103880544-465573593-1001
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3336
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3424
+Time: 2026-12-16 12:00:35.984762000 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3512
+Time: 2026-12-16 12:00:35.988052600 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3600
+Time: 2026-12-16 12:00:35.988052600 (UTC)
+Reason: BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3688
+Time: 2026-12-16 12:00:35.988052600 (UTC)
+Reason: BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3776
+Time: 2026-12-16 12:00:35.988052600 (UTC)
+Reason: DATA_EXTEND 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM 
+Name: desktop.ini
+
+Version: 2.0 Length: 88
+Reference Number: 66-1
+Parent Reference Number: 65-1
+Update Sequence Number: 3864
+Time: 2026-12-16 12:00:35.988052600 (UTC)
+Reason: DATA_EXTEND CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: desktop.ini
+
+Version: 2.0 Length: 96
+Reference Number: 67-1
+Parent Reference Number: 36-1
+Update Sequence Number: 3952
+Time: 2026-12-16 12:00:49.582917800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: IndexerVolumeGuid
+
+Version: 2.0 Length: 96
+Reference Number: 67-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4096
+Time: 2026-12-16 12:00:49.582917800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: IndexerVolumeGuid
+
+Version: 2.0 Length: 96
+Reference Number: 67-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4192
+Time: 2026-12-16 12:00:49.584651800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: IndexerVolumeGuid
+
+Version: 2.0 Length: 152
+Reference Number: 47-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4288
+Time: 2026-12-16 12:05:03.402373100 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.1
+
+Version: 2.0 Length: 152
+Reference Number: 48-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4440
+Time: 2026-12-16 12:05:03.407500500 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.1
+
+Version: 2.0 Length: 152
+Reference Number: 49-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4592
+Time: 2026-12-16 12:05:03.410061600 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.2
+
+Version: 2.0 Length: 152
+Reference Number: 50-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4744
+Time: 2026-12-16 12:05:03.410061600 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.2
+
+Version: 2.0 Length: 152
+Reference Number: 51-1
+Parent Reference Number: 36-1
+Update Sequence Number: 4896
+Time: 2026-12-16 12:05:03.412157900 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.3
+
+Version: 2.0 Length: 152
+Reference Number: 52-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5048
+Time: 2026-12-16 12:05:03.457392000 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.3
+
+Version: 2.0 Length: 152
+Reference Number: 53-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5200
+Time: 2026-12-16 12:05:03.457392000 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.4
+
+Version: 2.0 Length: 152
+Reference Number: 54-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5352
+Time: 2026-12-16 12:05:03.459839100 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.4
+
+Version: 2.0 Length: 152
+Reference Number: 55-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5504
+Time: 2026-12-16 12:05:03.463995000 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.5
+
+Version: 2.0 Length: 152
+Reference Number: 56-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5656
+Time: 2026-12-16 12:05:03.463995000 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.5
+
+Version: 2.0 Length: 152
+Reference Number: 57-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5808
+Time: 2026-12-16 12:05:03.468455900 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{09cf57b8-9e6c-43d4-ae1f-0408882a397d}.6
+
+Version: 2.0 Length: 152
+Reference Number: 58-1
+Parent Reference Number: 36-1
+Update Sequence Number: 5960
+Time: 2026-12-16 12:05:03.470567900 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{c9ca54a3-6983-46b7-8684-a7e5e23499e3}.6
+
+Version: 2.0 Length: 152
+Reference Number: 45-1
+Parent Reference Number: 36-1
+Update Sequence Number: 6112
+Time: 2026-12-16 12:05:03.473393100 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{93de4bce-e958-48b6-9fac-602d0294e5ef}.1
+
+Version: 2.0 Length: 152
+Reference Number: 46-1
+Parent Reference Number: 36-1
+Update Sequence Number: 6264
+Time: 2026-12-16 12:05:03.473393100 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{93de4bce-e958-48b6-9fac-602d0294e5ef}.2
+
+Version: 2.0 Length: 72
+Reference Number: 45-2
+Parent Reference Number: 5-5
+Update Sequence Number: 6416
+Time: 2026-12-16 12:25:37.032245700 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: PILOT
+
+Version: 2.0 Length: 72
+Reference Number: 45-2
+Parent Reference Number: 5-5
+Update Sequence Number: 6488
+Time: 2026-12-16 12:25:37.032245700 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: PILOT
+
+Version: 2.0 Length: 72
+Reference Number: 46-2
+Parent Reference Number: 45-2
+Update Sequence Number: 6560
+Time: 2026-12-16 12:25:37.035287500 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER
+
+Version: 2.0 Length: 72
+Reference Number: 46-2
+Parent Reference Number: 45-2
+Update Sequence Number: 6632
+Time: 2026-12-16 12:25:37.035287500 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER
+
+Version: 2.0 Length: 72
+Reference Number: 47-2
+Parent Reference Number: 45-2
+Update Sequence Number: 6704
+Time: 2026-12-16 12:25:37.152766200 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: NORMAL
+
+Version: 2.0 Length: 72
+Reference Number: 47-2
+Parent Reference Number: 45-2
+Update Sequence Number: 6776
+Time: 2026-12-16 12:25:37.152766200 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: NORMAL
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 6848
+Time: 2026-12-16 12:26:15.360754000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 6944
+Time: 2026-12-16 12:26:15.364208100 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 7040
+Time: 2026-12-16 12:26:15.364208100 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 96
+Reference Number: 49-2
+Parent Reference Number: 47-2
+Update Sequence Number: 7136
+Time: 2026-12-16 12:26:15.364208100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-normal.txt
+
+Version: 2.0 Length: 96
+Reference Number: 49-2
+Parent Reference Number: 47-2
+Update Sequence Number: 7232
+Time: 2026-12-16 12:26:15.364208100 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-normal.txt
+
+Version: 2.0 Length: 96
+Reference Number: 49-2
+Parent Reference Number: 47-2
+Update Sequence Number: 7328
+Time: 2026-12-16 12:26:15.366878500 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-normal.txt
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 7424
+Time: 2026-12-16 12:26:30.025415700 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 88
+Reference Number: 63-1
+Parent Reference Number: 36-1
+Update Sequence Number: 7576
+Time: 2026-12-16 12:26:30.025415700 (UTC)
+Reason: DATA_OVERWRITE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: tracking.log
+
+Version: 2.0 Length: 88
+Reference Number: 50-2
+Parent Reference Number: 65-1
+Update Sequence Number: 7664
+Time: 2026-12-16 12:36:34.384781100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $ITCOSNF.txt
+
+Version: 2.0 Length: 88
+Reference Number: 50-2
+Parent Reference Number: 65-1
+Update Sequence Number: 7752
+Time: 2026-12-16 12:36:34.387942300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $ITCOSNF.txt
+
+Version: 2.0 Length: 88
+Reference Number: 50-2
+Parent Reference Number: 65-1
+Update Sequence Number: 7840
+Time: 2026-12-16 12:36:34.387942300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $ITCOSNF.txt
+
+Version: 2.0 Length: 96
+Reference Number: 49-2
+Parent Reference Number: 47-2
+Update Sequence Number: 7928
+Time: 2026-12-16 12:36:34.389684000 (UTC)
+Reason: RENAME_OLD_NAME 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-normal.txt
+
+Version: 2.0 Length: 88
+Reference Number: 49-2
+Parent Reference Number: 65-1
+Update Sequence Number: 8024
+Time: 2026-12-16 12:36:34.389684000 (UTC)
+Reason: RENAME_NEW_NAME 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $RTCOSNF.txt
+
+Version: 2.0 Length: 88
+Reference Number: 49-2
+Parent Reference Number: 65-1
+Update Sequence Number: 8192
+Time: 2026-12-16 12:36:34.389684000 (UTC)
+Reason: RENAME_NEW_NAME CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $RTCOSNF.txt
+
+Version: 2.0 Length: 72
+Reference Number: 46-2
+Parent Reference Number: 45-2
+Update Sequence Number: 8280
+Time: 2026-12-16 13:11:28.349700500 (UTC)
+Reason: OBJECT_ID_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER
+
+Version: 2.0 Length: 72
+Reference Number: 46-2
+Parent Reference Number: 45-2
+Update Sequence Number: 8352
+Time: 2026-12-16 13:11:28.429694700 (UTC)
+Reason: OBJECT_ID_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 8424
+Time: 2026-12-16 13:11:28.451807000 (UTC)
+Reason: OBJECT_ID_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 8520
+Time: 2026-12-16 13:11:28.451807000 (UTC)
+Reason: OBJECT_ID_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 8616
+Time: 2026-12-16 13:24:19.048162000 (UTC)
+Reason: DATA_OVERWRITE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 8704
+Time: 2026-12-16 13:24:19.050120700 (UTC)
+Reason: DATA_OVERWRITE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 8792
+Time: 2026-12-17 05:27:31.202774000 (UTC)
+Reason: DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 8944
+Time: 2026-12-17 05:27:31.205457000 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 9096
+Time: 2026-12-17 05:27:40.709092800 (UTC)
+Reason: SECURITY_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 9208
+Time: 2026-12-17 05:27:40.709092800 (UTC)
+Reason: SECURITY_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 9320
+Time: 2026-12-17 05:57:31.626812900 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 64
+Reference Number: 5-5
+Parent Reference Number: 5-5
+Update Sequence Number: 9472
+Time: 2026-12-17 06:19:58.791976800 (UTC)
+Reason: OBJECT_ID_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: .
+
+Version: 2.0 Length: 64
+Reference Number: 5-5
+Parent Reference Number: 5-5
+Update Sequence Number: 9536
+Time: 2026-12-17 06:19:58.794928300 (UTC)
+Reason: OBJECT_ID_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM DIRECTORY 
+Name: .
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 9600
+Time: 2026-12-17 06:39:16.206066400 (UTC)
+Reason: DATA_OVERWRITE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 9688
+Time: 2026-12-17 06:39:16.207717600 (UTC)
+Reason: DATA_OVERWRITE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 9776
+Time: 2026-12-18 11:43:23.179817800 (UTC)
+Reason: DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 9928
+Time: 2026-12-18 11:43:23.181927600 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 104
+Reference Number: 51-2
+Parent Reference Number: 36-1
+Update Sequence Number: 10080
+Time: 2026-12-18 11:43:36.123659100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ResumeProtectionFolder
+
+Version: 2.0 Length: 104
+Reference Number: 51-2
+Parent Reference Number: 36-1
+Update Sequence Number: 10184
+Time: 2026-12-18 11:43:36.123659100 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ResumeProtectionFolder
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 10288
+Time: 2026-12-18 11:43:36.123659100 (UTC)
+Reason: SECURITY_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 112
+Reference Number: 61-1
+Parent Reference Number: 36-1
+Update Sequence Number: 10400
+Time: 2026-12-18 11:43:36.123659100 (UTC)
+Reason: SECURITY_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: AadRecoveryPasswordDelete
+
+Version: 2.0 Length: 96
+Reference Number: 48-2
+Parent Reference Number: 46-2
+Update Sequence Number: 10512
+Time: 2026-12-18 12:47:14.673046200 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: pilot-eraser.txt
+
+Version: 2.0 Length: 72
+Reference Number: 46-2
+Parent Reference Number: 45-2
+Update Sequence Number: 10608
+Time: 2026-12-18 12:47:14.675964800 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER
+
+Version: 2.0 Length: 72
+Reference Number: 47-2
+Parent Reference Number: 45-2
+Update Sequence Number: 10680
+Time: 2026-12-18 12:47:14.675964800 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: NORMAL
+
+Version: 2.0 Length: 72
+Reference Number: 45-2
+Parent Reference Number: 5-5
+Update Sequence Number: 10752
+Time: 2026-12-18 12:47:14.675964800 (UTC)
+Reason: FILE_DELETE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: PILOT
+
+Version: 2.0 Length: 72
+Reference Number: 45-3
+Parent Reference Number: 5-5
+Update Sequence Number: 10824
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: data
+
+Version: 2.0 Length: 72
+Reference Number: 45-3
+Parent Reference Number: 5-5
+Update Sequence Number: 10896
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: data
+
+Version: 2.0 Length: 72
+Reference Number: 46-3
+Parent Reference Number: 45-3
+Update Sequence Number: 10968
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ctrl
+
+Version: 2.0 Length: 72
+Reference Number: 46-3
+Parent Reference Number: 45-3
+Update Sequence Number: 11040
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ctrl
+
+Version: 2.0 Length: 88
+Reference Number: 47-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11112
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 47-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11200
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 47-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11288
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 47-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11376
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 47-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11464
+Time: 2026-12-18 12:52:43.342462800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 48-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11552
+Time: 2026-12-18 12:52:43.534087000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 48-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11640
+Time: 2026-12-18 12:52:43.534087000 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 48-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11728
+Time: 2026-12-18 12:52:43.535809800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 48-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11816
+Time: 2026-12-18 12:52:43.535809800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 48-3
+Parent Reference Number: 46-3
+Update Sequence Number: 11904
+Time: 2026-12-18 12:52:43.536406800 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 52-2
+Parent Reference Number: 46-3
+Update Sequence Number: 11992
+Time: 2026-12-18 12:52:43.539810700 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 52-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12080
+Time: 2026-12-18 12:52:43.539810700 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 52-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12168
+Time: 2026-12-18 12:52:43.540940900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 52-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12288
+Time: 2026-12-18 12:52:43.540940900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 52-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12376
+Time: 2026-12-18 12:52:43.540940900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 53-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12464
+Time: 2026-12-18 12:52:43.545676100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 53-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12552
+Time: 2026-12-18 12:52:43.545676100 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 53-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12640
+Time: 2026-12-18 12:52:43.546540200 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 53-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12728
+Time: 2026-12-18 12:52:43.547231300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 53-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12816
+Time: 2026-12-18 12:52:43.547231300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 54-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12904
+Time: 2026-12-18 12:52:43.550114100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 54-2
+Parent Reference Number: 46-3
+Update Sequence Number: 12992
+Time: 2026-12-18 12:52:43.550114100 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 54-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13080
+Time: 2026-12-18 12:52:43.550939200 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 54-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13168
+Time: 2026-12-18 12:52:43.551373700 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 54-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13256
+Time: 2026-12-18 12:52:43.551373700 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 55-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13344
+Time: 2026-12-18 12:52:43.553228900 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 55-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13432
+Time: 2026-12-18 12:52:43.553228900 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 55-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13520
+Time: 2026-12-18 12:52:43.553228900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 55-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13608
+Time: 2026-12-18 12:52:43.553228900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 55-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13696
+Time: 2026-12-18 12:52:43.553228900 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 56-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13784
+Time: 2026-12-18 12:52:43.558287800 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 56-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13872
+Time: 2026-12-18 12:52:43.558287800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 56-2
+Parent Reference Number: 46-3
+Update Sequence Number: 13960
+Time: 2026-12-18 12:52:43.559528700 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 56-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14048
+Time: 2026-12-18 12:52:43.560297100 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 56-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14136
+Time: 2026-12-18 12:52:43.560720300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 57-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14224
+Time: 2026-12-18 12:52:43.563213000 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 57-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14312
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 57-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14400
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 57-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14488
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 57-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14576
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 58-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14664
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 58-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14752
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 58-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14840
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 58-2
+Parent Reference Number: 46-3
+Update Sequence Number: 14928
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 58-2
+Parent Reference Number: 46-3
+Update Sequence Number: 15016
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 68-1
+Parent Reference Number: 46-3
+Update Sequence Number: 15104
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 68-1
+Parent Reference Number: 46-3
+Update Sequence Number: 15192
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 68-1
+Parent Reference Number: 46-3
+Update Sequence Number: 15280
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 68-1
+Parent Reference Number: 46-3
+Update Sequence Number: 15368
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 68-1
+Parent Reference Number: 46-3
+Update Sequence Number: 15456
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: CTRL-010.txt
+
+Version: 2.0 Length: 72
+Reference Number: 69-1
+Parent Reference Number: 45-3
+Update Sequence Number: 15544
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: del
+
+Version: 2.0 Length: 72
+Reference Number: 69-1
+Parent Reference Number: 45-3
+Update Sequence Number: 15616
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: del
+
+Version: 2.0 Length: 88
+Reference Number: 70-1
+Parent Reference Number: 69-1
+Update Sequence Number: 15688
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 70-1
+Parent Reference Number: 69-1
+Update Sequence Number: 15776
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 70-1
+Parent Reference Number: 69-1
+Update Sequence Number: 15864
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 70-1
+Parent Reference Number: 69-1
+Update Sequence Number: 15952
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 70-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16040
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-001.txt
+
+Version: 2.0 Length: 88
+Reference Number: 71-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16128
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 71-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16216
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 71-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16384
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 71-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16472
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 71-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16560
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-002.txt
+
+Version: 2.0 Length: 88
+Reference Number: 72-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16648
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 72-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16736
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 72-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16824
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 72-1
+Parent Reference Number: 69-1
+Update Sequence Number: 16912
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 72-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17000
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-003.txt
+
+Version: 2.0 Length: 88
+Reference Number: 73-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17088
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 73-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17176
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 73-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17264
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 73-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17352
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 73-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17440
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-004.txt
+
+Version: 2.0 Length: 88
+Reference Number: 74-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17528
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 74-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17616
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 74-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17704
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 74-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17792
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 74-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17880
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-005.txt
+
+Version: 2.0 Length: 88
+Reference Number: 75-1
+Parent Reference Number: 69-1
+Update Sequence Number: 17968
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 75-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18056
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 75-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18144
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 75-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18232
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 75-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18320
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-006.txt
+
+Version: 2.0 Length: 88
+Reference Number: 76-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18408
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 76-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18496
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 76-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18584
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 76-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18672
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 76-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18760
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-007.txt
+
+Version: 2.0 Length: 88
+Reference Number: 77-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18848
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 77-1
+Parent Reference Number: 69-1
+Update Sequence Number: 18936
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 77-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19024
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 77-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19112
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 77-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19200
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-008.txt
+
+Version: 2.0 Length: 88
+Reference Number: 78-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19288
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 78-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19376
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 78-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19464
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 78-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19552
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 78-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19640
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-009.txt
+
+Version: 2.0 Length: 88
+Reference Number: 79-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19728
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 79-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19816
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 79-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19904
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 79-1
+Parent Reference Number: 69-1
+Update Sequence Number: 19992
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 79-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20080
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-010.txt
+
+Version: 2.0 Length: 88
+Reference Number: 80-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20168
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-011.txt
+
+Version: 2.0 Length: 88
+Reference Number: 80-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20256
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-011.txt
+
+Version: 2.0 Length: 88
+Reference Number: 80-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20344
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-011.txt
+
+Version: 2.0 Length: 88
+Reference Number: 80-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20480
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-011.txt
+
+Version: 2.0 Length: 88
+Reference Number: 80-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20568
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-011.txt
+
+Version: 2.0 Length: 88
+Reference Number: 81-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20656
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-012.txt
+
+Version: 2.0 Length: 88
+Reference Number: 81-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20744
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-012.txt
+
+Version: 2.0 Length: 88
+Reference Number: 81-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20832
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-012.txt
+
+Version: 2.0 Length: 88
+Reference Number: 81-1
+Parent Reference Number: 69-1
+Update Sequence Number: 20920
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-012.txt
+
+Version: 2.0 Length: 88
+Reference Number: 81-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21008
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-012.txt
+
+Version: 2.0 Length: 88
+Reference Number: 82-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21096
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-013.txt
+
+Version: 2.0 Length: 88
+Reference Number: 82-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21184
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-013.txt
+
+Version: 2.0 Length: 88
+Reference Number: 82-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21272
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-013.txt
+
+Version: 2.0 Length: 88
+Reference Number: 82-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21360
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-013.txt
+
+Version: 2.0 Length: 88
+Reference Number: 82-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21448
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-013.txt
+
+Version: 2.0 Length: 88
+Reference Number: 83-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21536
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-014.txt
+
+Version: 2.0 Length: 88
+Reference Number: 83-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21624
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-014.txt
+
+Version: 2.0 Length: 88
+Reference Number: 83-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21712
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-014.txt
+
+Version: 2.0 Length: 88
+Reference Number: 83-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21800
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-014.txt
+
+Version: 2.0 Length: 88
+Reference Number: 83-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21888
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-014.txt
+
+Version: 2.0 Length: 88
+Reference Number: 84-1
+Parent Reference Number: 69-1
+Update Sequence Number: 21976
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-015.txt
+
+Version: 2.0 Length: 88
+Reference Number: 84-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22064
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-015.txt
+
+Version: 2.0 Length: 88
+Reference Number: 84-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22152
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-015.txt
+
+Version: 2.0 Length: 88
+Reference Number: 84-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22240
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-015.txt
+
+Version: 2.0 Length: 88
+Reference Number: 84-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22328
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-015.txt
+
+Version: 2.0 Length: 88
+Reference Number: 85-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22416
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-016.txt
+
+Version: 2.0 Length: 88
+Reference Number: 85-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22504
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-016.txt
+
+Version: 2.0 Length: 88
+Reference Number: 85-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22592
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-016.txt
+
+Version: 2.0 Length: 88
+Reference Number: 85-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22680
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-016.txt
+
+Version: 2.0 Length: 88
+Reference Number: 85-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22768
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-016.txt
+
+Version: 2.0 Length: 88
+Reference Number: 86-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22856
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-017.txt
+
+Version: 2.0 Length: 88
+Reference Number: 86-1
+Parent Reference Number: 69-1
+Update Sequence Number: 22944
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-017.txt
+
+Version: 2.0 Length: 88
+Reference Number: 86-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23032
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-017.txt
+
+Version: 2.0 Length: 88
+Reference Number: 86-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23120
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-017.txt
+
+Version: 2.0 Length: 88
+Reference Number: 86-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23208
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-017.txt
+
+Version: 2.0 Length: 88
+Reference Number: 87-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23296
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-018.txt
+
+Version: 2.0 Length: 88
+Reference Number: 87-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23384
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-018.txt
+
+Version: 2.0 Length: 88
+Reference Number: 87-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23472
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-018.txt
+
+Version: 2.0 Length: 88
+Reference Number: 87-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23560
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-018.txt
+
+Version: 2.0 Length: 88
+Reference Number: 87-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23648
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-018.txt
+
+Version: 2.0 Length: 88
+Reference Number: 88-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23736
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-019.txt
+
+Version: 2.0 Length: 88
+Reference Number: 88-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23824
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-019.txt
+
+Version: 2.0 Length: 88
+Reference Number: 88-1
+Parent Reference Number: 69-1
+Update Sequence Number: 23912
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-019.txt
+
+Version: 2.0 Length: 88
+Reference Number: 88-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24000
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-019.txt
+
+Version: 2.0 Length: 88
+Reference Number: 88-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24088
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-019.txt
+
+Version: 2.0 Length: 88
+Reference Number: 89-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24176
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-020.txt
+
+Version: 2.0 Length: 88
+Reference Number: 89-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24264
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-020.txt
+
+Version: 2.0 Length: 88
+Reference Number: 89-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24352
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-020.txt
+
+Version: 2.0 Length: 88
+Reference Number: 89-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24440
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-020.txt
+
+Version: 2.0 Length: 88
+Reference Number: 89-1
+Parent Reference Number: 69-1
+Update Sequence Number: 24576
+Time: 2026-12-18 12:52:43.564594300 (UTC)
+Reason: DATA_OVERWRITE DATA_EXTEND FILE_CREATE BASIC_INFO_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: DEL-020.txt
+
+Version: 2.0 Length: 88
+Reference Number: 90-1
+Parent Reference Number: 5-5
+Update Sequence Number: 24664
+Time: 2026-12-18 13:10:06.602925100 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER-PROBE
+
+Version: 2.0 Length: 88
+Reference Number: 90-1
+Parent Reference Number: 5-5
+Update Sequence Number: 24752
+Time: 2026-12-18 13:10:06.604617700 (UTC)
+Reason: FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER-PROBE
+
+Version: 2.0 Length: 80
+Reference Number: 91-1
+Parent Reference Number: 90-1
+Update Sequence Number: 24840
+Time: 2026-12-18 13:10:06.692976300 (UTC)
+Reason: FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: probe.txt
+
+Version: 2.0 Length: 80
+Reference Number: 91-1
+Parent Reference Number: 90-1
+Update Sequence Number: 24920
+Time: 2026-12-18 13:10:06.763175800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: probe.txt
+
+Version: 2.0 Length: 80
+Reference Number: 91-1
+Parent Reference Number: 90-1
+Update Sequence Number: 25000
+Time: 2026-12-18 13:10:06.763175800 (UTC)
+Reason: DATA_EXTEND FILE_CREATE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: probe.txt
+
+Version: 2.0 Length: 88
+Reference Number: 90-1
+Parent Reference Number: 5-5
+Update Sequence Number: 25080
+Time: 2026-12-18 13:12:31.175228800 (UTC)
+Reason: OBJECT_ID_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER-PROBE
+
+Version: 2.0 Length: 80
+Reference Number: 91-1
+Parent Reference Number: 90-1
+Update Sequence Number: 25168
+Time: 2026-12-18 13:12:31.256602800 (UTC)
+Reason: OBJECT_ID_CHANGE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: probe.txt
+
+Version: 2.0 Length: 80
+Reference Number: 91-1
+Parent Reference Number: 90-1
+Update Sequence Number: 25248
+Time: 2026-12-18 13:12:31.256602800 (UTC)
+Reason: OBJECT_ID_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: probe.txt
+
+Version: 2.0 Length: 88
+Reference Number: 90-1
+Parent Reference Number: 5-5
+Update Sequence Number: 25328
+Time: 2026-12-18 13:12:31.319859400 (UTC)
+Reason: OBJECT_ID_CHANGE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: DIRECTORY 
+Name: ERASER-PROBE
+
+Version: 2.0 Length: 152
+Reference Number: 44-1
+Parent Reference Number: 36-1
+Update Sequence Number: 25416
+Time: 2026-12-18 13:13:30.120875800 (UTC)
+Reason: DATA_EXTEND DATA_TRUNCATION CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: HIDDEN SYSTEM ARCHIVE 
+Name: FVE2.{da392a22-cae0-4f0f-9a30-b8830385d046}
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 25568
+Time: 2026-12-18 13:25:16.500420200 (UTC)
+Reason: DATA_OVERWRITE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+
+Version: 2.0 Length: 88
+Reference Number: 33-1
+Parent Reference Number: 30-1
+Update Sequence Number: 25656
+Time: 2026-12-18 13:25:16.504292900 (UTC)
+Reason: DATA_OVERWRITE CLOSE 
+Source Info: 
+Security Id: 0
+Attributes: ARCHIVE 
+Name: $TxfLog.blf
+

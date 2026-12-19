@@ -1,0 +1,9 @@
+Experiment: K02-R1-A
+Original file: DEL-018.txt
+Original path: E:\K02-R1-A\data\del\DEL-018.txt
+Original size: 1322 bytes
+Recovered file: K02-RIISO8Y-recovered.txt
+Recovered size: 1322 bytes
+Ground Truth SHA-256: CF4513C8B47AD068C897143F7ABB49B7469C0F94BB1C588439D4795C9F743145
+Recovered SHA-256: CF4513C8B47AD068C897143F7ABB49B7469C0F94BB1C588439D4795C9F743145
+Verification: MATCH

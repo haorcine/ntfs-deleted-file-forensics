@@ -1,0 +1,31 @@
+MFT Entry Header Values:
+Entry: 70        Sequence: 1
+$LogFile Sequence Number: 8439727
+Allocated File
+Links: 1
+
+$STANDARD_INFORMATION Attribute Values:
+Flags: Archive
+Owner ID: 0
+Security ID: 273  (S-1-5-32-544)
+Last User Journal Update Sequence Number: 16040
+Created:	2026-12-18 12:52:43.564594300 (UTC)
+File Modified:	2026-12-18 06:00:26.000000000 (UTC)
+MFT Modified:	2026-12-18 10:16:37.343749800 (UTC)
+Accessed:	2026-12-18 13:06:48.232227900 (UTC)
+
+$FILE_NAME Attribute Values:
+Flags: Archive
+Name: DEL-001.txt
+Parent MFT Entry: 69 	Sequence: 1
+Allocated Size: 0   	Actual Size: 0
+Created:	2026-12-18 12:52:43.564594300 (UTC)
+File Modified:	2026-12-18 12:52:43.564594300 (UTC)
+MFT Modified:	2026-12-18 12:52:43.564594300 (UTC)
+Accessed:	2026-12-18 12:52:43.564594300 (UTC)
+
+Attributes: 
+Type: $STANDARD_INFORMATION (16-0)   Name: N/A   Resident   size: 72
+Type: $FILE_NAME (48-2)   Name: N/A   Resident   size: 88
+Type: $DATA (128-3)   Name: N/A   Non-Resident   size: 1322  init_size: 1322
+2138 
